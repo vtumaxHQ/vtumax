@@ -1,173 +1,197 @@
-# VTUMax – WordPress VTU Plugin
+# VTUMax
 
-![WordPress](https://img.shields.io/badge/WordPress-Compatible-blue)
-![PHP](https://img.shields.io/badge/PHP-8.0%2B-purple)
-![License](https://img.shields.io/badge/License-Proprietary-orange)
+> The Fintech Plugin for WordPress
 
-Sell Airtime, Data Bundles, Electricity Tokens, Cable TV Subscriptions, Exam Pins, and other digital services directly from your WordPress website.
+Turn your WordPress website into a complete digital services and fintech platform.
 
-VTUMax transforms any WordPress site into a fully automated VTU (Virtual Top-Up) platform with wallet support, reseller features, API integrations, and instant order fulfillment.
+VTUMax enables businesses, resellers, agencies, and enterprises to sell digital products, accept payments, manage wallets, automate transactions, and operate globally — all from a single WordPress installation.
 
 ---
 
-## 🚀 Features
+## Why VTUMax?
 
-### Digital Products
+Most WordPress VTU plugins focus on a few services.
 
-* Airtime Recharge
+VTUMax provides a complete ecosystem with multi-currency support, payment infrastructure, wallet management, white-label capabilities, mobile applications, AI integrations, and a growing addon marketplace.
+
+### Built for Scale
+
+* 🌍 178+ Supported Currencies
+* 💳 20+ Payment Gateway Integrations
+* 🔌 50+ Premium Addons
+* 📱 Android & iOS Apps
+* 🤖 AI Features Powered by Zela
+* 🎨 Full White-Label Support
+* 📊 Advanced Analytics
+* ⚡ Fast & Optimized
+* 🔒 Secure by Design
+* 🛒 WooCommerce Compatible
+* 🌎 Multi-Country Ready
+
+---
+
+## Features
+
+### Digital Services
+
+Sell virtually any digital service from your website.
+
+* Airtime
 * Data Bundles
 * Electricity Bills
-* Cable TV Subscriptions
-* WAEC Pins
-* NECO Pins
-* JAMB ePIN
-* Result Checker Pins
+* Cable TV
+* Exam PINs
+* Digital Products
+* Custom Services
 
-### Business Features
+### Wallet System
 
-* Customer Wallet System
-* Automated Order Processing
+Give users a built-in wallet experience.
+
+* Wallet Funding
 * Transaction History
-* Profit & Commission Tracking
-* User Dashboard
-* Reseller Support
-* API Provider Switching
+* Purchase Tracking
+* Balance Management
+* Automated Processing
 
-### Payment Support
+### Payments
 
-* Paystack
-* Monnify
-* Flutterwave
-* Bank Transfer
-* Custom Payment Gateways
+Accept payments through multiple gateways and local payment methods.
 
-### Admin Features
+* Multiple Payment Providers
+* Automatic Verification
+* Wallet Deposits
+* Global Transactions
+* Multi-Currency Support
 
-* Order Management
-* Sales Analytics
-* User Management
-* Pricing Configuration
-* Provider Management
-* Transaction Monitoring
+### Analytics
 
----
+Track your business performance in real time.
 
-## 📦 Installation
+* Revenue Reports
+* Customer Growth
+* Transaction Metrics
+* Service Performance
+* Financial Insights
 
-1. Download the latest release.
+### White Label
 
-2. Upload the plugin ZIP through WordPress Admin.
+Launch your own branded platform.
 
-3. Activate the plugin.
+* Custom Branding
+* Custom Domain Support
+* Branded Customer Experience
+* Mobile App Branding
 
-4. Navigate to:
+### AI Features
 
-   **VTUMax → Settings**
+Powered by Zela AI.
 
-5. Configure:
-
-   * Payment Gateway
-   * VTU API Provider
-   * Product Pricing
-   * Wallet Settings
-
-6. Save changes.
-
-Your VTU platform is now ready.
+* AI Customer Support
+* Smart Automation
+* Workflow Assistance
+* WhatsApp Integrations
 
 ---
 
-## 🔧 Requirements
+## Screenshots
 
-* WordPress 6.0+
-* PHP 8.0+
-* MySQL 5.7+ or MariaDB 10+
-* SSL Certificate (Recommended)
+### Dashboard
 
----
+![Dashboard](./screenshots/dashboard.png)
 
-## 🌍 Supported Providers
+### Analytics
 
-VTUMax supports multiple VTU providers and can easily be extended with custom integrations.
+![Analytics](./screenshots/analytics.png)
 
-Examples:
+### Wallet
 
-* N3TData
-* VTU9ja
-* GeniusData
-* Custom APIs
+![Wallet](./screenshots/wallet.png)
+
+### Mobile App
+
+![Mobile App](./screenshots/mobile-app.png)
 
 ---
 
-## 💳 Wallet System
+## Installation
 
-Users can:
+1. Upload the VTUMax plugin.
+2. Activate the plugin.
+3. Complete the setup wizard.
+4. Configure your preferred payment methods.
+5. Start selling immediately.
 
-* Fund Wallet
-* Purchase Services
-* View Transactions
-* Track Order Status
-* Download Receipts
-
----
-
-## 📱 Mobile Friendly
-
-Built with a responsive interface that works across:
-
-* Desktop
-* Tablet
-* Mobile Devices
+VTUMax automatically handles most configuration in the background.
 
 ---
 
-## 🛠 Developer Friendly
+## Requirements
 
-VTUMax provides:
-
-* REST API Support
-* Webhooks
-* Custom Hooks & Filters
-* Extendable Architecture
-* Custom Gateway Integration
+| Requirement | Version            |
+| ----------- | ------------------ |
+| PHP         | 8.1+               |
+| WordPress   | Latest Recommended |
+| SSL         | Recommended        |
 
 ---
 
-## 📸 Screenshots
+## Addons
 
-Coming Soon
+Extend VTUMax with over 50 addons.
+
+Examples include:
+
+* Advanced Reporting
+* AI Features
+* White Label Tools
+* Mobile App Modules
+* Custom Integrations
+* Enterprise Extensions
 
 ---
 
-## ❓ Support
+## Mobile Applications
+
+VTUMax includes companion mobile applications for:
+
+* Android
+* iOS
+
+Provide your customers with a seamless mobile experience while managing your business from anywhere.
+
+---
+
+## Documentation
+
+Visit the official documentation:
+
+https://vtumax.com/docs
+
+---
+
+## Support
 
 Need help?
 
-Open an issue on GitHub or contact the VTUMax team.
-
-Website: https://vtumax.com
-
----
-
-## 🤝 Contributing
-
-Contributions, bug reports, and feature requests are welcome.
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Submit a pull request
+* Website: https://vtumax.com
+* Documentation: https://vtumax.com/docs
+* GitHub Issues: https://github.com/vtumaxHQ/vtumax/issues
 
 ---
 
-## 📄 License
+## License
 
-Copyright © VTUMax.
+VTUMax is proprietary software.
 
-All Rights Reserved.
+Unauthorized redistribution, resale, modification, or redistribution of premium components is prohibited.
 
 ---
 
-## ⭐ Star the Project
+## About
 
-If VTUMax helps your business, consider giving the repository a star to support development.
+VTUMax has been powering digital commerce businesses for years and continues to evolve with new integrations, AI capabilities, payment solutions, and enterprise features.
+
+Built for WordPress.
+Built for growth.
+Built for scale.
